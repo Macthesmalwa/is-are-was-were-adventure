@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(60%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(90%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EI%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#146d7b">
+<meta name="description" content="Is, Are, Was, Were Adventure | deployed with HTMLaunch">
+<link rel="canonical" href="https://Macthesmalwa.github.io/is-are-was-were-adventure/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Is, Are, Was, Were Adventure">
+<meta property="og:title" content="Is, Are, Was, Were Adventure">
+<meta property="og:description" content="Is, Are, Was, Were Adventure | deployed with HTMLaunch">
+<meta property="og:url" content="https://Macthesmalwa.github.io/is-are-was-were-adventure/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fis-are-was-were-adventure%2F?w=1200&h=630">
+<meta property="og:image:alt" content="Is, Are, Was, Were Adventure">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Is, Are, Was, Were Adventure">
+<meta name="twitter:description" content="Is, Are, Was, Were Adventure | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2FMacthesmalwa.github.io%2Fis-are-was-were-adventure%2F?w=1200&h=630">
+<meta name="twitter:image:alt" content="Is, Are, Was, Were Adventure">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Is, Are, Was, Were Adventure</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@600;800&display=swap');
+
+        :root {
+            --bg-grad: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            --card-bg: rgba(255, 255, 255, 0.95);
+            --primary: #FF6B6B;
+            --secondary: #4ECDC4;
+            --accent: #FFE66D;
+            --purple: #6C5CE7;
+            --text: #2D3436;
+        }
+
+        * {
+            box-sizing: border-box;
+            user-select: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: var(--bg-grad);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--text);
+            padding: 15px;
+        }
+
+        #app {
+            width: 100%;
+            max-width: 800px;
+            min-height: 580px;
+            background: var(--card-bg);
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+            padding: 30px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            border: 6px solid #fff;
+            overflow: hidden;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 15px;
+            border-bottom: 3px dashed #dfe6e9;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .title-small {
+            font-family: 'Fredoka One', cursive;
+            font-size: 1.4rem;
+            color: var(--purple);
+        }
+
+        .stats {
+            display: flex;
+            gap: 12px;
+            font-weight: 800;
+            font-size: 1.1rem;
+            align-items: center;
+        }
+
+        .badge {
+            background: var(--accent);
+            padding: 6px 15px;
+            border-radius: 20px;
+            box-shadow: 0 4px 0 #d9be3b;
+        }
+
+        .badge-q {
+            background: var(--secondary);
+            color: white;
+            box-shadow: 0 4px 0 #339b94;
+        }
+
+        .mute-btn {
+            background: #fff;
+            border: 3px solid var(--purple);
+            border-radius: 50%;
+            width: 42px;
+            height: 42px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        .mute-btn:hover { transform: scale(1.1); }
+
+        /* Progress Bar */
+        .progress-wrap {
+            width: 100%;
+            height: 14px;
+            background: #dfe6e9;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #00b894, #55efc4);
+            transition: width 0.4s ease;
+        }
+
+        /* Screens */
+        .screen {
+            display: none;
+            flex: 1;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .screen.active {
+            display: flex;
+            animation: popIn 0.35s ease;
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.92); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        h1 {
+            font-family: 'Fredoka One', cursive;
+            font-size: 2.6rem;
+            color: var(--primary);
+            text-shadow: 3px 3px 0 #ffeaa7;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #636e72;
+            margin-bottom: 25px;
+        }
+
+        .rules-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            width: 100%;
+            max-width: 550px;
+            margin-bottom: 25px;
+        }
+
+        .rule-card {
+            background: #f8f9fa;
+            border: 3px solid #dfe6e9;
+            border-radius: 16px;
+            padding: 12px;
+            font-weight: 800;
+            font-size: 1rem;
+        }
+
+        .rule-card span {
+            color: var(--purple);
+            font-family: 'Fredoka One', cursive;
+            font-size: 1.2rem;
+        }
+
+        .btn {
+            font-family: 'Fredoka One', cursive;
+            font-size: 1.4rem;
+            padding: 14px 36px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            color: white;
+            background: #00b894;
+            box-shadow: 0 7px 0 #00896f;
+            transition: transform 0.15s;
+        }
+
+        .btn:hover { transform: translateY(-2px); }
+        .btn:active { transform: translateY(4px); box-shadow: 0 3px 0 #00896f; }
+
+        /* Quiz Area */
+        .tense-pill {
+            display: inline-block;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-weight: 800;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+            color: white;
+        }
+
+        .tense-present { background: #0984e3; }
+        .tense-past { background: #e17055; }
+
+        .question-box {
+            background: #f0f8ff;
+            border: 4px solid #a1c4fd;
+            border-radius: 24px;
+            padding: 25px 30px;
+            width: 100%;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 0 #d0e3ff;
+        }
+
+        .emoji-big {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .sentence {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #2d3436;
+            line-height: 1.5;
+        }
+
+        .blank {
+            display: inline-block;
+            min-width: 100px;
+            border-bottom: 5px solid var(--purple);
+            color: var(--purple);
+            padding: 0 10px;
+            margin: 0 5px;
+        }
+
+        .options-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            width: 100%;
+            max-width: 520px;
+        }
+
+        .opt-btn {
+            font-family: 'Fredoka One', cursive;
+            font-size: 1.6rem;
+            padding: 16px;
+            border-radius: 20px;
+            border: 4px solid #fff;
+            background: linear-gradient(145deg, #74b9ff, #0984e3);
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 6px 0 #0652dd;
+            transition: transform 0.15s, background 0.2s;
+        }
+
+        .opt-btn:hover { transform: scale(1.04); }
+        .opt-btn:disabled { cursor: default; }
+        .opt-btn.correct { background: #2ECC71; box-shadow: 0 6px 0 #219653; }
+        .opt-btn.wrong { background: #ff4757; box-shadow: 0 6px 0 #c0392b; animation: shake 0.35s; }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-8px); }
+            75% { transform: translateX(8px); }
+        }
+
+        .hint-text {
+            margin-top: 15px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: var(--purple);
+            min-height: 28px;
+        }
+
+        /* Feedback Popup */
+        #feedback {
+            position: absolute;
+            top: 18px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #2ECC71;
+            color: white;
+            font-family: 'Fredoka One', cursive;
+            font-size: 1.5rem;
+            padding: 10px 26px;
+            border-radius: 50px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            z-index: 100;
+            display: none;
+        }
+
+        /* Confetti */
+        .confetti {
+            position: fixed;
+            width: 12px;
+            height: 12px;
+            top: -20px;
+            z-index: 999;
+            animation: fall 3s linear forwards;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(105vh) rotate(720deg); }
+        }
+
+        .stars-row {
+            font-size: 2.5rem;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<div id="app">
+    <div id="feedback">Great Job!</div>
+
+    <!-- Header -->
+    <div class="header" id="game-header" style="display:none;">
+        <div class="title-small">✨ Is, Are, Was & Were</div>
+        <div class="stats">
+            <div class="badge badge-q" id="q-display">Q 1 / 15</div>
+            <div class="badge" id="score-display">⭐ 0</div>
+            <button class="mute-btn" id="mute-btn" onclick="toggleMute()" title="Mute/Unmute">🔊</button>
+        </div>
+    </div>
+
+    <div class="progress-wrap" id="progress-wrap" style="display:none;">
+        <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <!-- Start Screen -->
+    <div id="start-screen" class="screen active">
+        <h1>🎈 Is, Are, Was & Were 🎈</h1>
+        <p class="subtitle">Fun Grammar Game • 15 Exciting Questions!</p>
+        <div class="rules-grid">
+            <div class="rule-card"><span>IS</span> → One (Now / Today)</div>
+            <div class="rule-card"><span>ARE</span> → Many (Now / Today)</div>
+            <div class="rule-card"><span>WAS</span> → One (Yesterday / Past)</div>
+            <div class="rule-card"><span>WERE</span> → Many (Yesterday / Past)</div>
+        </div>
+        <button class="btn" onclick="startGame()">▶ START GAME</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quiz-screen" class="screen">
+        <div id="tense-badge" class="tense-pill tense-present">NOW (Present)</div>
+        <div class="question-box">
+            <span class="emoji-big" id="q-emoji">🐱</span>
+            <div class="sentence" id="q-sentence"></div>
+        </div>
+        <div class="options-grid" id="options-grid"></div>
+        <div class="hint-text" id="hint-text"></div>
+    </div>
+
+    <!-- Win Screen -->
+    <div id="win-screen" class="screen">
+        <h1>🏆 HURRAY! YOU DID IT! 🏆</h1>
+        <div class="stars-row" id="star-rating">⭐⭐⭐</div>
+        <p class="subtitle" id="result-msg">Awesome work!</p>
+        <div style="font-size: 2rem; font-weight: 800; margin-bottom: 25px;" id="final-score">Score: 0 / 150</div>
+        <button class="btn" onclick="startGame()">🔄 PLAY AGAIN</button>
+    </div>
+</div>
+
+<script>
+    const questions = [
+        { emoji: "🐱", sentence: "The cat ___ sleeping on the sofa now.", ans: "is", tense: "NOW (Present)", hint: "One cat, happening now." },
+        { emoji: "👧👧", sentence: "The girls ___ playing in the park today.", ans: "are", tense: "NOW (Present)", hint: "Many girls, happening now." },
+        { emoji: "👦", sentence: "Rahul ___ very happy yesterday.", ans: "was", tense: "PAST (Yesterday)", hint: "One boy, yesterday." },
+        { emoji: "🐶🐶", sentence: "The dogs ___ barking loudly last night.", ans: "were", tense: "PAST (Last night)", hint: "Many dogs, in the past." },
+        { emoji: "☀️", sentence: "It ___ a sunny day today.", ans: "is", tense: "NOW (Present)", hint: "'It' is singular, today." },
+        { emoji: "🍎🍎", sentence: "These apples ___ very sweet.", ans: "are", tense: "NOW (Present)", hint: "Many apples, present time." },
+        { emoji: "🎂", sentence: "Yesterday ___ my birthday!", ans: "was", tense: "PAST (Yesterday)", hint: "One day, in the past." },
+        { emoji: "👨‍👩‍👧‍👦", sentence: "We ___ at the zoo last Sunday.", ans: "were", tense: "PAST (Last Sunday)", hint: "'We' is plural, in the past." },
+        { emoji: "📚", sentence: "My books ___ on the table right now.", ans: "are", tense: "NOW (Present)", hint: "Many books, right now." },
+        { emoji: "👩‍🏫", sentence: "She ___ my best friend in Grade 1.", ans: "was", tense: "PAST (Grade 1)", hint: "'She' is singular, past time." },
+        { emoji: "⚽", sentence: "He ___ kicking the ball now.", ans: "is", tense: "NOW (Present)", hint: "'He' is singular, happening now." },
+        { emoji: "🐦🐦", sentence: "The birds ___ singing in the tree this morning.", ans: "were", tense: "PAST (This morning)", hint: "Many birds, earlier today." },
+        { emoji: "🧒", sentence: "You ___ a very smart student!", ans: "are", tense: "NOW (Present)", hint: "With 'you' in present, use are." },
+        { emoji: "😴", sentence: "I ___ very sleepy last night.", ans: "was", tense: "PAST (Last night)", hint: "With 'I' in the past, use was." },
+        { emoji: "🎈🎈", sentence: "There ___ five balloons at the party yesterday.", ans: "were", tense: "PAST (Yesterday)", hint: "Five balloons (plural), yesterday." }
+    ];
+
+    const options = ["is", "are", "was", "were"];
+    const compliments = ["Awesome!", "Great job!", "Superstar!", "Fantastic!", "Well done!", "Brilliant!", "Way to go!"];
+
+    let currentIdx = 0;
+    let score = 0;
+    let correctCount = 0;
+    let isMuted = false;
+    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+    function toggleMute() {
+        isMuted = !isMuted;
+        document.getElementById('mute-btn').textContent = isMuted ? '🔇' : '🔊';
+    }
+
+    function playTone(freq, type, duration, delay = 0) {
+        if (isMuted) return;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime + delay);
+        gain.gain.setValueAtTime(0.18, audioCtx.currentTime + delay);
+        gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + delay + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(audioCtx.currentTime + delay);
+        osc.stop(audioCtx.currentTime + delay + duration);
+    }
+
+    function sfxCorrect() {
+        playTone(523.25, 'sine', 0.14, 0);
+        playTone(659.25, 'sine', 0.14, 0.1);
+        playTone(783.99, 'sine', 0.22, 0.2);
+    }
+
+    function sfxWrong() {
+        playTone(220, 'sawtooth', 0.18, 0);
+        playTone(175, 'sawtooth', 0.22, 0.14);
+    }
+
+    function sfxFanfare() {
+        playTone(523, 'triangle', 0.2, 0);
+        playTone(659, 'triangle', 0.2, 0.15);
+        playTone(783, 'triangle', 0.2, 0.3);
+        playTone(1046, 'triangle', 0.45, 0.45);
+    }
+
+    function speak(text) {
+        if (isMuted || !('speechSynthesis' in window)) return;
+        window.speechSynthesis.cancel();
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.rate = 1.05;
+        utter.pitch = 1.2;
+        window.speechSynthesis.speak(utter);
+    }
+
+    function showFeedback(text, isGood) {
+        const fb = document.getElementById('feedback');
+        fb.textContent = text;
+        fb.style.background = isGood ? '#2ECC71' : '#FF4757';
+        fb.style.display = 'block';
+        setTimeout(() => fb.style.display = 'none', 1100);
+    }
+
+    function spawnConfetti() {
+        const colors = ['#FF6B6B', '#4ECDC4', '#FFE66D', '#6C5CE7', '#2ECC71', '#FF9F43'];
+        for (let i = 0; i < 65; i++) {
+            const c = document.createElement('div');
+            c.className = 'confetti';
+            c.style.left = Math.random() * 100 + 'vw';
+            c.style.background = colors[Math.floor(Math.random() * colors.length)];
+            c.style.animationDuration = (Math.random() * 2 + 2) + 's';
+            document.body.appendChild(c);
+            setTimeout(() => c.remove(), 4000);
+        }
+    }
+
+    function showScreen(id) {
+        document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+        document.getElementById(id).classList.add('active');
+    }
+
+    function startGame() {
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        currentIdx = 0;
+        score = 0;
+        correctCount = 0;
+        document.getElementById('game-header').style.display = 'flex';
+        document.getElementById('progress-wrap').style.display = 'block';
+        updateStats();
+        showScreen('quiz-screen');
+        loadQuestion();
+    }
+
+    function updateStats() {
+        document.getElementById('q-display').textContent = `Q ${Math.min(currentIdx + 1, questions.length)} / ${questions.length}`;
+        document.getElementById('score-display').textContent = `⭐ ${score}`;
+        document.getElementById('progress-bar').style.width = `${(currentIdx / questions.length) * 100}%`;
+    }
+
+    function loadQuestion() {
+        const q = questions[currentIdx];
+        updateStats();
+
+        const badge = document.getElementById('tense-badge');
+        badge.textContent = q.tense;
+        badge.className = 'tense-pill ' + (q.tense.startsWith('NOW') ? 'tense-present' : 'tense-past');
+
+        document.getElementById('q-emoji').textContent = q.emoji;
+        document.getElementById('q-sentence').innerHTML = q.sentence.replace('___', '<span class="blank" id="blank-slot">?</span>');
+        document.getElementById('hint-text').textContent = `💡 Hint: ${q.hint}`;
+
+        const grid = document.getElementById('options-grid');
+        grid.innerHTML = '';
+
+        options.forEach(opt => {
+            const btn = document.createElement('button');
+            btn.className = 'opt-btn';
+            btn.textContent = opt;
+            btn.onclick = () => checkAnswer(btn, opt, q);
+            grid.appendChild(btn);
+        });
+    }
+
+    function checkAnswer(btn, choice, q) {
+        const allBtns = document.querySelectorAll('.opt-btn');
+
+        if (choice === q.ans) {
+            allBtns.forEach(b => b.disabled = true);
+            btn.classList.add('correct');
+            document.getElementById('blank-slot').textContent = choice;
+            score += 10;
+            correctCount++;
+            sfxCorrect();
+            const msg = compliments[Math.floor(Math.random() * compliments.length)];
+            showFeedback(msg + " 🌟", true);
+            speak(msg);
+
+            setTimeout(() => {
+                currentIdx++;
+                if (currentIdx < questions.length) {
+                    loadQuestion();
+                } else {
+                    finishGame();
+                }
+            }, 1100);
+        } else {
+            btn.classList.add('wrong');
+            btn.disabled = true;
+            sfxWrong();
+            showFeedback("Try again! 😊", false);
+            speak("Oops, try again!");
+        }
+    }
+
+    function finishGame() {
+        document.getElementById('progress-bar').style.width = '100%';
+        document.getElementById('final-score').textContent = `Score: ⭐ ${score} / ${questions.length * 10}  (${correctCount}/${questions.length} Correct)`;
+
+        let stars = "⭐⭐⭐";
+        let msg = "You are an Is, Are, Was, Were Superstar!";
+        if (correctCount < 8) { stars = "⭐"; msg = "Good try! Play again to get more stars!"; }
+        else if (correctCount < 13) { stars = "⭐⭐"; msg = "Great job! You're getting really good!"; }
+
+        document.getElementById('star-rating').textContent = stars;
+        document.getElementById('result-msg').textContent = msg;
+
+        showScreen('win-screen');
+        sfxFanfare();
+        spawnConfetti();
+        speak("Hurray! You finished all 15 questions!");
+    }
+</script>
+</body>
+</html>
+
